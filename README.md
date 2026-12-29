@@ -16,7 +16,12 @@ Software developer with **6 years of experience** across full-stack development,
 - [PiBot](https://github.com/Darshandobariy/PiBot) — A local-first AI agent team for macOS, Windows, and Linux.
 - [Refloow-Video-Editor](https://github.com/Darshandobariy/Refloow-Video-Editor) — Fork of [Refloow/Refloow-Video-Editor](https://github.com/Refloow/Refloow-Video-Editor), an open-source, privacy-first desktop video editor.
 - [octo-agent](https://github.com/Darshandobariy/octo-agent) — Fork of [open-octo/octo-agent](https://github.com/open-octo/octo-agent), a self-hosted AI coding agent.
-- [Scrollable Video Website Sample](https://darshandobariy.github.io/scrollable-video-website-sample/) — Responsive page with scroll-controlled video playback.
+- [Scrollable Video Website Sample](https://darshandobariy.github.io/scrollable-website-sample/) — Responsive page with scroll-controlled video playback.
+
+## Projects
+
+- [Darshan Dobariya — Portfolio](https://darshan-dobariya-portfolio.netlify.app/) — Personal portfolio covering expertise, experience, selected work, and contact.
+- [Scrollable Video Website](https://darshan-scrollable-website-sample.netlify.app/) — Scroll-driven storytelling page where a video advances frame by frame as you scroll.
 
 ## Focus areas
 
