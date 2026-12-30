@@ -3,12 +3,8 @@
 **Full-Stack Software Developer | AI/ML | Python**  
 Ahmedabad
 
-Software developer with **6 years of experience** across full-stack development, Python, and AI/ML. I build practical software and explore local-first AI tools and developer products.
+Software developer with **5 years of experience** across full-stack development, Python, and AI/ML. I build practical software and explore local-first AI tools and developer products.
 
-## Experience
-
-- **Advinonex (NS Engineers)** — Full-Stack Developer, AI/ML · 4 years
-- **Rapid Data Labs** — Python and AI/ML Developer · 2 years
 
 ## Selected repositories
 
